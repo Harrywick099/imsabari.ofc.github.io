@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>s.abariiii</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+  :root{
+    --bg-overlay: rgba(2,6,23,0.64);
+    --accent: #ff2c8f;
+    --accent-2: #ff2424; /* 🔥 changed accent red */
+    --muted: #cbd5e1;
+    --card: rgba(255,255,255,0.05);
+  }
+
+  [data-theme="light"] {
+    --bg-overlay: rgba(0,0,0,0.18);
+    --accent: #ff2424;
+    --accent-2: #ff6b6b;
+    --muted: #222;
+    --card: rgba(255,255,255,0.85);
+  }
+
+  html,body{height:100%;margin:0;font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased}
+  body{
+    --bg-img: url("https://fluttering-violet-4qmycyq3zi.edgeone.app/I%20have%20no%20enemies%20_%20Vinland%20Saga%20iphone%204k%20wallpaper%20lock%20screen%20theme%20idea.jpeg");
+    background-image: var(--bg-img);
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    min-height:100vh;
+    color:var(--muted);
+    position:relative;
+    overflow-x:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  body::before{
+    content:"";
+    position:fixed; inset:0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.8));
+    z-index:0;
+  }
+
+  .page {
+    z-index:1;
+    width:100%;
+    max-width:920px;
+    margin:20px;
+    border-radius:16px;
+    padding:20px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.25));
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px) saturate(130%);
+    display:grid;
+    grid-template-columns: 1fr 360px;
+    gap:20px;
+  }
+
+  @media (max-width:880px){
+    .page{
+      grid-template-columns:1fr;
+      padding:16px;
+      margin:12px;
+      gap:16px;
+    }
+    .left h1{font-size:2rem;text-align:center;}
+    .left p.lead{text-align:center;}
+    .links{width:100%;align-items:center;}
+    .btn{width:100%;justify-content:center;}
+    .right{order:2;padding:0;}
+    .card{padding:12px;}
+    iframe{height:280px;}
+  }
+
+  .left h1{
+    margin:0 0 8px;
+    font-size:2.6rem;
+    color:var(--accent);
+    text-shadow: 0 0 20px rgba(255,36,36,0.6);
+    letter-spacing:0.6px;
+    animation:pop 900ms cubic-bezier(.2,.9,.2,1);
+  }
+  @keyframes pop{0%{transform:translateY(10px);opacity:0}100%{transform:none;opacity:1}}
+
+  .left p.lead{
+    margin:6px 0 18px;
+    color:var(--muted);
+    max-width:60ch;
+    line-height:1.5;
+  }
+
+  .links{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:8px;
+  }
+  .btn{
+    display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;
+    text-decoration:none;color:#fff;
+    background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+    border:1px solid rgba(255,255,255,0.06);
+    transition:transform .18s ease, box-shadow .18s ease;
+    font-weight:600;
+  }
+  .btn .ico {
+    width:40px;height:40px;border-radius:10px;
+    display:inline-grid;place-items:center;
+  }
+  .btn:hover{transform:translateY(-4px);}
+  .btn--spotify .ico{background:linear-gradient(135deg,#1db954,#1ed760)}
+  .btn--pinterest .ico{background:linear-gradient(135deg,#bd081c,#ff6f6f)}
+  .btn--github .ico{background:linear-gradient(135deg,#6e5494,#3f3f46)}
+
+  .right {padding:8px}
+  .card {
+    background: var(--card);
+    border-radius:12px;padding:14px;
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .player iframe{width:100%;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.5)}
+
+  .controls{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:8px;
+  }
+  .control-btn{
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.1);
+    padding:8px 12px;
+    border-radius:8px;
+    color:var(--muted);
+    cursor:pointer;
+  }
+
+  .float-wrap{position:fixed;pointer-events:none;inset:0;z-index:0;}
+  .float {
+    position:absolute; font-size:18px; color:var(--accent); opacity:.7;
+    animation:floatUp linear infinite;
+  }
+  @keyframes floatUp {
+    0%{transform:translateY(0) scale(1);opacity:0.9}
+    100%{transform:translateY(-700px) scale(0.4);opacity:0}
+  }
+</style>
+</head>
+<body data-theme="dark">
+  <div class="page">
+    <div class="left">
+      <h1>s.abariiii</h1>
+      <p class="lead">Welcome — music, edits & vibes. Tap a link, play a track, and float with the neon.</p>
+
+      <div class="links">
+        <a class="btn btn--spotify" href="https://open.spotify.com/user/31qxyaatejppwxvq35ocu4lhdnqu?si=juA6x8y6TS-n0ONj6mjwWg" target="_blank">
+          <span class="ico">🎧</span><span>Spotify</span>
+        </a>
+        <a class="btn btn--pinterest" href="https://pin.it/3pkEno0XM" target="_blank">
+          <span class="ico">📌</span><span>Pinterest</span>
+        </a>
+        <a class="btn btn--github" href="https://github.com/sabariiii" target="_blank">
+          <span class="ico">💻</span><span>GitHub</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <strong style="color:#fff;">Now Playing</strong>
+        <iframe src="https://open.spotify.com/embed/track/0RJ7HhnQxJEOpGC5Htmez4?utm_source=generator&theme=0"
+          width="100%" height="152" frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="float-wrap"></div>
+
+<script>
+  const floatWrap = document.querySelector('.float-wrap');
+  function spawnFloat(){
+    const el = document.createElement('div');
+    el.className = 'float';
+    el.textContent = '♥';
+    el.style.left = Math.random()*100 + 'vw';
+    el.style.fontSize = (12 + Math.random()*22) + 'px';
+    el.style.opacity = (0.5 + Math.random()*0.6).toFixed(2);
+    el.style.animationDuration = (5 + Math.random()*6) + 's';
+    floatWrap.appendChild(el);
+    setTimeout(()=> el.remove(), 11000);
+  }
+  setInterval(spawnFloat, 600);
+</script>
+</body>
+</html>
